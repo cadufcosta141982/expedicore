@@ -1,0 +1,26 @@
+# Compilação e instaladores
+build/
+dist/
+output/
+*.exe
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Temporários
+tmp/
+*.log
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Editor e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Configuração específica deste computador
+data/config.json
